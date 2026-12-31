@@ -2,7 +2,7 @@ export default {
   // List URLs here directly
   urlsToPing: [
     "https://string-session-artistbots-8a13.onrender.com",
-    "https://example2.com",
+    "https://reaction-gdsm.onrender.com",
     // Add more URLs as needed
   ],
 
